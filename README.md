@@ -1,12 +1,22 @@
 # Learnly
 
-An online learning platform for students and teachers to create and purchase courses, developed using the MERN stack and Socket.io.
+An online learning platform for students and instructors to enroll in and create courses, developed using React.js, Node.js, Express.js, MongoDB and Socket.io. It was originally developed as our 2024 bachelor's thesis project.
+
+## Overview
+
+Learnly is the official repository for the 2024 bachelor's thesis _Design and Implementation of an Online Learning Platform_, submitted to the Computer and Communication Engineering Department, Faculty of Engineering, Alexandria University, in June 2024. The thesis was prepared by Mohammad Helaly, Moustafa Daebis, Youssef Walid, Omar Shehab, Mohamed Shamarka, and Abdelrahman El Attar under the supervision of Prof. Dr. Sahar M. Ghanem.
+
+The platform combines ideas from learning destination sites, learning management systems, and virtual classrooms. Instructors can create courses with structured sections and video modules stored on AWS S3, manage course content and information, and host livestreams with live chat. Students can browse and filter the course catalog, enroll in courses, watch lectures at their own pace, write reviews, and discuss course material with instructors and other students in realtime course channels. The platform also includes course and instructor analytics and a Mailchimp-powered newsletter.
 
 ## Project Status
 
 This is an older learning project and is currently on hold. The full product is not being actively maintained as a production service, and some backend-dependent flows may be unavailable or incomplete.
 
 The repository remains available primarily as a frontend showcase and historical reference for the application UI, course flows, dashboards, and realtime learning experience concepts.
+
+## Submission Archive
+
+The `archive/2024-bachelors-thesis-submission` branch preserves the codebase exactly as it was when it was submitted as our bachelor's thesis project in June of 2024. The main codebase has since received bug fixes, small cleanups, and documentation updates, so this archive branch remains available as the historical submission snapshot.
 
 ## Tech Stack
 
